@@ -19,9 +19,11 @@
 - [Usage](#usage)
 - [What it actually does](#what-it-actually-does)
 - [Uninstalling](#uninstalling)
-- [Disclaimer](#disclaimer)
 - [License](#license)
-- [Maintainer](#maintainer)
+- [Disclaimer](#disclaimer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
@@ -80,14 +82,16 @@ icacls "<path>" /grant *S-1-3-4:F /t /c /l
 
 Run the script with `-Remove` to cleanly delete all registry keys it created. No other system settings are touched.
 
-## Disclaimer
-
-This script modifies the Windows Registry (`HKEY_CLASSES_ROOT`) and grants elevated file/folder permissions. Use at your own risk. Always understand what a script does before running it with administrator rights — review [`Manage-TakeOwnershipMenu.ps1`](./Manage-TakeOwnershipMenu.ps1) before use.
-
 ## License
 
 MIT — feel free to use, modify, and share.
 
-## Maintainer
+## Disclaimer
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+This script modifies the Windows Registry (`HKEY_CLASSES_ROOT`) and grants elevated file/folder permissions. Use at your own risk. Always understand what a script does before running it with administrator rights — review [`Manage-TakeOwnershipMenu.ps1`](./Manage-TakeOwnershipMenu.ps1) before use.
+
+## Researcher
+
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
