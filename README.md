@@ -1,4 +1,4 @@
-# Take Ownership feature on Windows
+<h1 align="center">Take Ownership feature on Windows</h1>
 
 <div align="center">
 
