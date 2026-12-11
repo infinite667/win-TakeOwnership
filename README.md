@@ -1,5 +1,30 @@
 # Take Ownership feature on Windows
 
+<div align="center">
+
+![Language: PowerShell](https://img.shields.io/badge/Language-PowerShell-5391FE?style=flat-square) ![Target: Windows](https://img.shields.io/badge/Target-Windows-0078D6?style=flat-square) ![Project: Windows Utility](https://img.shields.io/badge/Project-Windows%20Utility-5B6CFF?style=flat-square)
+
+*A PowerShell utility for managing a Take Ownership entry in the Windows Explorer context menu.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Features](#features)
+- [Requirements](#requirements)
+- [Usage](#usage)
+- [What it actually does](#what-it-actually-does)
+- [Uninstalling](#uninstalling)
+- [Disclaimer](#disclaimer)
+- [License](#license)
+- [Maintainer](#maintainer)
+
+---
+
 > A PowerShell utility for managing a Take Ownership entry in the Windows Explorer context menu.
 A PowerShell script that adds or removes a **"Take Ownership"** entry from the Windows Explorer right-click context menu — letting you quickly take administrative ownership of files, folders, and drives without manually running `takeown` / `icacls` from the command line.
 
@@ -62,3 +87,7 @@ This script modifies the Windows Registry (`HKEY_CLASSES_ROOT`) and grants eleva
 ## License
 
 MIT — feel free to use, modify, and share.
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
