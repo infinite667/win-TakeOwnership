@@ -1,4 +1,6 @@
 # Take Ownership feature on Windows
+
+> A PowerShell utility for managing a Take Ownership entry in the Windows Explorer context menu.
 A PowerShell script that adds or removes a **"Take Ownership"** entry from the Windows Explorer right-click context menu — letting you quickly take administrative ownership of files, folders, and drives without manually running `takeown` / `icacls` from the command line.
 
 ## Features
