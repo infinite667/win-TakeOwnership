@@ -92,9 +92,11 @@ This script modifies the Windows Registry (`HKEY_CLASSES_ROOT`) and grants eleva
 
 ## Researcher
 
-**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
-
 <div align="center">
+
+### Murat Mehmeti
+
+**Cybersecurity Research | Penetration Testing | IT & Security**
 
 [![GitHub](https://img.shields.io/badge/GITHUB-INFINITE667-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/infinite667)
 
